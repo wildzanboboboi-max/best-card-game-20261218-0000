@@ -1,0 +1,5 @@
+html, body { margin: 0; padding: 0; background: #17100c; }
+#wrap { display: grid; place-items: center; min-height: 100vh; }
+#stage { width: min(1280px, 100vw); height: auto; display: block; box-shadow: 0 24px 80px rgba(0,0,0,.65); }
+#fallback { color: #d8c49a; font: 16px/1.5 Georgia, serif; max-width: 760px; padding: 0 20px; }
+canvas + #fallback { position: absolute; left: -9999px; }
